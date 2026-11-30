@@ -24,6 +24,7 @@ Mostly bug fixes in projects I actually use.
 | merged via Copybara | google-deepmind/concordia | [#299](https://github.com/google-deepmind/concordia/pull/299) Honor remove_duplicates when searching nested data |
 | merged | google-deepmind/concordia | [#276](https://github.com/google-deepmind/concordia/pull/276) Fix typos in document docstrings and package description |
 | merged by a maintainer | google-deepmind/open_spiel | [#1602](https://github.com/google-deepmind/open_spiel/pull/1602) Fix out-of-bounds write in dou_dizhu when nobody wins the auction |
+| merged | google-github-actions/run-gemini-cli | [#542](https://github.com/google-github-actions/run-gemini-cli/pull/542) fix: install extensions with non-interactive consent |
 | merged | mahmoud/boltons | [#472](https://github.com/mahmoud/boltons/pull/472) Keep the stop barrel valid during cross-barrel deletion |
 | merged | mahmoud/boltons | [#471](https://github.com/mahmoud/boltons/pull/471) Normalize BarrelList slice bounds and reverse steps |
 | merged | mahmoud/boltons | [#469](https://github.com/mahmoud/boltons/pull/469) Support aware datetimes when relative time defaults to now |
@@ -70,7 +71,6 @@ Mostly bug fixes in projects I actually use.
 | open | google-deepmind/regress-lm | [#139](https://github.com/google-deepmind/regress-lm/pull/139) docs: fix broken Extended Usage navigation link in README |
 | open | google-gemini/gemini-cli | [#30496](https://github.com/google-gemini/gemini-cli/pull/30496) fix(cli): preserve history and stop replay when checkpoint restore fails |
 | open | google-gemini/gemini-cli | [#30401](https://github.com/google-gemini/gemini-cli/pull/30401) fix(core): preserve configured MCP timeout during tool refresh |
-| open | google-github-actions/run-gemini-cli | [#542](https://github.com/google-github-actions/run-gemini-cli/pull/542) fix: install extensions with non-interactive consent |
 | open | google/etils | [#831](https://github.com/google/etils/pull/831) fix(epath): preserve cloud URI schemes in fsspec walks |
 | open | google/python-fire | [#704](https://github.com/google/python-fire/pull/704) Preserve template arguments that contain unhashable literals |
 | open | huggingface/evaluate | [#809](https://github.com/huggingface/evaluate/pull/809) Recognize existing directories with dots when saving results |
