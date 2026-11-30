@@ -12,6 +12,7 @@
   "organizations": [
     {"name": "xAI", "repos": ["xai-org/"], "logo": "xai-org"},
     {"name": "Google DeepMind", "repos": ["google-deepmind/"], "logo": "google-deepmind"},
+    {"name": "Gemini CLI", "repos": ["google-github-actions/run-gemini-cli"], "logo": "google-gemini"},
     {"name": "NVIDIA", "repos": ["NVIDIA/"], "logo": "NVIDIA"},
     {"name": "Microsoft", "repos": ["microsoft/"], "logo": "microsoft"},
     {"name": "OpenAI", "repos": ["openai/"], "logo": "openai"},
@@ -25,6 +26,7 @@
     {"pr": "xai-org/xai-sdk-python#223", "says": "Made xAI's Python SDK compatible with protobuf 7."},
     {"pr": "google-deepmind/open_spiel#1602", "says": "Fixed an out-of-bounds memory write in OpenSpiel's Dou Dizhu game."},
     {"pr": "google-deepmind/concordia#299", "says": "Fixed nested data search ignoring an option and crashing on plain values."},
+    {"pr": "google-github-actions/run-gemini-cli#542", "says": "Fixed extension installs getting stuck in Gemini CLI's GitHub Action."},
     {"pr": "mahmoud/boltons#471", "says": "Fixed 9 bugs in boltons, from list slicing to seeking in JSONL streams."},
     {"pr": "aboutcode-org/scancode-toolkit#5343", "says": "Fixed license scans missing Chinese and Japanese license texts."},
     {"pr": "NVIDIA/garak#2383", "says": "Stopped garak's AI safety judge from losing the question it was grading."},
