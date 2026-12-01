@@ -11,7 +11,7 @@
 Mostly bug fixes in projects I actually use.
 
 <details>
-<summary><b>Every upstream pull request</b> (83)</summary>
+<summary><b>Every upstream pull request</b> (84)</summary>
 
 | Status | Repository | Pull request |
 | :--- | :--- | :--- |
@@ -65,6 +65,7 @@ Mostly bug fixes in projects I actually use.
 | open | aboutcode-org/scancode-toolkit | [#4783](https://github.com/aboutcode-org/scancode-toolkit/pull/4783) Fix incorrect timing parameter passed to run_scanners |
 | open | aboutcode-org/scancode-toolkit | [#4782](https://github.com/aboutcode-org/scancode-toolkit/pull/4782) Fix unreachable JSON validation code in validate_input_path |
 | open | anthropics/anthropic-sdk-python | [#1913](https://github.com/anthropics/anthropic-sdk-python/pull/1913) fix(tools): preserve an explicitly empty description |
+| open | gemini-cli-extensions/code-review | [#26](https://github.com/gemini-cli-extensions/code-review/pull/26) feat: support reviewing uncommitted changes |
 | open | google-deepmind/concordia | [#475](https://github.com/google-deepmind/concordia/pull/475) Preserve memory text when restoring checkpoints |
 | open | google-deepmind/optax | [#1716](https://github.com/google-deepmind/optax/pull/1716) Fix ACProp second moment to use the new first moment |
 | open | google-deepmind/optax | [#1715](https://github.com/google-deepmind/optax/pull/1715) Fix incorrect (1 - b2) coefficient in scale_by_adan |
