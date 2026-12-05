@@ -11,7 +11,7 @@
 Mostly bug fixes in projects I actually use.
 
 <details>
-<summary><b>Every upstream pull request</b> (84)</summary>
+<summary><b>Every upstream pull request</b> (85)</summary>
 
 | Status | Repository | Pull request |
 | :--- | :--- | :--- |
@@ -98,6 +98,7 @@ Mostly bug fixes in projects I actually use.
 | closed | google-deepmind/torax | [#2637](https://github.com/google-deepmind/torax/pull/2637) Normalize TGLF ExB rotation to the poloidal field |
 | closed | google-gemini/gemini-cli | [#29871](https://github.com/google-gemini/gemini-cli/pull/29871) fix(core): keep the unsent request when loop recovery starts before a turn |
 | closed | mahmoud/boltons | [#470](https://github.com/mahmoud/boltons/pull/470) Reject BarrelList item indexes past the end |
+| closed | nasa/SC | [#197](https://github.com/nasa/SC/pull/197) Fix nasa/SC#191, correct active RTS count on table reload |
 | closed | ShaiqRaza/portfolioWebsiteFrontend | [#1](https://github.com/ShaiqRaza/portfolioWebsiteFrontend/pull/1) Media Query issue &amp;&amp; unneccesary imports  |
 
 </details>
