@@ -90,7 +90,6 @@ Mostly bug fixes in projects I actually use.
 | open | package-url/packageurl-python | [#235](https://github.com/package-url/packageurl-python/pull/235) Avoid crashing on Go package URLs without a version |
 | open | RocketChat/Rocket.Chat | [#41030](https://github.com/RocketChat/Rocket.Chat/pull/41030) fix: Encrypted toggle ignored when creating a discussion |
 | open | RocketChat/Rocket.Chat | [#41028](https://github.com/RocketChat/Rocket.Chat/pull/41028) i18n: Fix spelling errors in English source strings |
-| open | sgl-project/sglang | [#28845](https://github.com/sgl-project/sglang/pull/28845) Fix Llama32 tool-call parser truncating text after final call |
 | closed | aboutcode-org/fetchcode | [#210](https://github.com/aboutcode-org/fetchcode/pull/210) Preserve npm scopes when fetching package metadata |
 | closed | aboutcode-org/scancode.io | [#2253](https://github.com/aboutcode-org/scancode.io/pull/2253) Clone GitHub and GitLab repository URLs given as inputs |
 | closed | aounkazmi-dev/Car-Show-Speed | [#2](https://github.com/aounkazmi-dev/Car-Show-Speed/pull/2) removing redirectives |
@@ -99,6 +98,7 @@ Mostly bug fixes in projects I actually use.
 | closed | google-gemini/gemini-cli | [#29871](https://github.com/google-gemini/gemini-cli/pull/29871) fix(core): keep the unsent request when loop recovery starts before a turn |
 | closed | mahmoud/boltons | [#470](https://github.com/mahmoud/boltons/pull/470) Reject BarrelList item indexes past the end |
 | closed | nasa/SC | [#197](https://github.com/nasa/SC/pull/197) Fix nasa/SC#191, correct active RTS count on table reload |
+| closed | sgl-project/sglang | [#28845](https://github.com/sgl-project/sglang/pull/28845) Fix Llama32 tool-call parser truncating text after final call |
 | closed | ShaiqRaza/portfolioWebsiteFrontend | [#1](https://github.com/ShaiqRaza/portfolioWebsiteFrontend/pull/1) Media Query issue &amp;&amp; unneccesary imports  |
 
 </details>
