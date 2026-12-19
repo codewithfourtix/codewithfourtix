@@ -4,14 +4,14 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Acodewithfourtix+is%3Apublic&type=pullrequests">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithfourtix/codewithfourtix/main/assets/upstream-dark.svg">
-    <img alt="Merged upstream. xAI: Made xAI&#x27;s Python SDK compatible with protobuf 7. Pull requests: xai-sdk-python #223. Google DeepMind: Fixed an out-of-bounds memory write in OpenSpiel&#x27;s Dou Dizhu game. Pull requests: concordia #276 #299 #300, open_spiel #1602. Gemini CLI: Fixed extension installs getting stuck in Gemini CLI&#x27;s GitHub Action. Pull requests: run-gemini-cli #542. Microsoft: Fixed NVIDIA model settings crashing every request in Semantic Kernel. Pull requests: semantic-kernel #14698. boltons: Fixed 9 bugs in boltons, from list slicing to seeking in JSONL streams. Pull requests: 9 pull requests. AboutCode: Fixed license scans missing Chinese and Japanese license texts. Pull requests: scancode-toolkit #4781 #5343, scancode.io #2286 #2366. In review. NVIDIA: Stopped garak&#x27;s AI safety judge from losing the question it was grading. Pull requests: garak #2383, NVTX #181. OpenAI: Fixed finished fine-tuning jobs still showing Running in the .NET SDK. Pull requests: whisper #2846 #2847, openai-dotnet #1456, tiktoken #611. Google: fix(epath): preserve cloud URI schemes in fsspec walks Pull requests: etils #831, python-fire #704. Anthropic: Let developers clear a tool&#x27;s description in Anthropic&#x27;s Python SDK. Pull requests: anthropic-sdk-python #1913. Hugging Face: Let evaluate save results on machines without Git installed. Pull requests: evaluate #808 #809." src="https://raw.githubusercontent.com/codewithfourtix/codewithfourtix/main/assets/upstream-light.svg" width="100%">
+    <img alt="Merged upstream. xAI: Made xAI&#x27;s Python SDK compatible with protobuf 7. Pull requests: xai-sdk-python #223. Google DeepMind: Fixed an out-of-bounds memory write in OpenSpiel&#x27;s Dou Dizhu game. Pull requests: concordia #276 #299 #300, open_spiel #1602. Gemini CLI: Fixed extension installs getting stuck in Gemini CLI&#x27;s GitHub Action. Pull requests: run-gemini-cli #542. Microsoft: Fixed NVIDIA model settings crashing every request in Semantic Kernel. Pull requests: semantic-kernel #14698. boltons: Fixed 9 bugs in boltons, from list slicing to seeking in JSONL streams. Pull requests: 9 pull requests. AboutCode: Fixed license scans missing Chinese and Japanese license texts. Pull requests: scancode-toolkit #4781 #5343, scancode.io #2286 #2366. In review. NVIDIA: Stopped garak&#x27;s AI safety judge from losing the question it was grading. Pull requests: garak #2383, NVTX #181. OpenAI: Fixed finished fine-tuning jobs still showing Running in the .NET SDK. Pull requests: whisper #2846 #2847, openai-dotnet #1456, tiktoken #611. Google: fix(core): harden uniq output operand and rg option checks in commandSafety Pull requests: etils #831, gemini-cli #30926, python-fire #704. Anthropic: Let developers clear a tool&#x27;s description in Anthropic&#x27;s Python SDK. Pull requests: anthropic-sdk-python #1913. Hugging Face: Let evaluate save results on machines without Git installed. Pull requests: evaluate #808 #809." src="https://raw.githubusercontent.com/codewithfourtix/codewithfourtix/main/assets/upstream-light.svg" width="100%">
   </picture>
 </a>
 
 Mostly bug fixes in projects I actually use.
 
 <details>
-<summary><b>Every upstream pull request</b> (85)</summary>
+<summary><b>Every upstream pull request</b> (89)</summary>
 
 | Status | Repository | Pull request |
 | :--- | :--- | :--- |
@@ -25,6 +25,7 @@ Mostly bug fixes in projects I actually use.
 | merged | google-deepmind/concordia | [#276](https://github.com/google-deepmind/concordia/pull/276) Fix typos in document docstrings and package description |
 | merged by a maintainer | google-deepmind/open_spiel | [#1602](https://github.com/google-deepmind/open_spiel/pull/1602) Fix out-of-bounds write in dou_dizhu when nobody wins the auction |
 | merged | google-github-actions/run-gemini-cli | [#542](https://github.com/google-github-actions/run-gemini-cli/pull/542) fix: install extensions with non-interactive consent |
+| merged | KazmaAI/kazma | [#281](https://github.com/KazmaAI/kazma/pull/281) fix: preserve diff body lines starting with --- or +++ in split_hunks |
 | merged | mahmoud/boltons | [#472](https://github.com/mahmoud/boltons/pull/472) Keep the stop barrel valid during cross-barrel deletion |
 | merged | mahmoud/boltons | [#471](https://github.com/mahmoud/boltons/pull/471) Normalize BarrelList slice bounds and reverse steps |
 | merged | mahmoud/boltons | [#469](https://github.com/mahmoud/boltons/pull/469) Support aware datetimes when relative time defaults to now |
@@ -70,10 +71,12 @@ Mostly bug fixes in projects I actually use.
 | open | google-deepmind/optax | [#1716](https://github.com/google-deepmind/optax/pull/1716) Fix ACProp second moment to use the new first moment |
 | open | google-deepmind/optax | [#1715](https://github.com/google-deepmind/optax/pull/1715) Fix incorrect (1 - b2) coefficient in scale_by_adan |
 | open | google-deepmind/regress-lm | [#139](https://github.com/google-deepmind/regress-lm/pull/139) docs: fix broken Extended Usage navigation link in README |
+| open | google-gemini/gemini-cli | [#30926](https://github.com/google-gemini/gemini-cli/pull/30926) fix(core): harden uniq output operand and rg option checks in commandSafety |
 | open | google/etils | [#831](https://github.com/google/etils/pull/831) fix(epath): preserve cloud URI schemes in fsspec walks |
 | open | google/python-fire | [#704](https://github.com/google/python-fire/pull/704) Preserve template arguments that contain unhashable literals |
 | open | huggingface/evaluate | [#809](https://github.com/huggingface/evaluate/pull/809) Recognize existing directories with dots when saving results |
 | open | huggingface/evaluate | [#808](https://github.com/huggingface/evaluate/pull/808) Allow saving evaluation results when Git is not installed |
+| open | KUWAITNET/djvue | [#7](https://github.com/KUWAITNET/djvue/pull/7) Fix renderFormsetErrors crash on non-formset and non-array errors |
 | open | microsoft/knack | [#309](https://github.com/microsoft/knack/pull/309) Preserve UTF-8 config values when updating settings |
 | open | microsoft/typespec | [#12669](https://github.com/microsoft/typespec/pull/12669) [C#] Respect configured JSON document options in BinaryData write fallback |
 | open | mofa-org/mofa | [#1720](https://github.com/mofa-org/mofa/pull/1720) fix(monitoring): restore dashboard resource ID routes |
@@ -83,6 +86,7 @@ Mostly bug fixes in projects I actually use.
 | open | openai/tiktoken | [#611](https://github.com/openai/tiktoken/pull/611) Fix concurrent cache initialization on Windows |
 | open | openai/whisper | [#2847](https://github.com/openai/whisper/pull/2847) Escape timestamp arrows in word-level subtitles |
 | open | openai/whisper | [#2846](https://github.com/openai/whisper/pull/2846) Keep each transcript segment on one TSV row |
+| open | ottuco/ottu-py | [#48](https://github.com/ottuco/ottu-py/pull/48) fix(auth): return False for BasicAuth with empty credentials |
 | open | package-url/packageurl-python | [#237](https://github.com/package-url/packageurl-python/pull/237) Skip Swift archive URLs when namespace or version is missing |
 | open | package-url/packageurl-python | [#236](https://github.com/package-url/packageurl-python/pull/236) Preserve package names inside npm prerelease versions |
 | open | package-url/packageurl-python | [#235](https://github.com/package-url/packageurl-python/pull/235) Avoid crashing on Go package URLs without a version |
